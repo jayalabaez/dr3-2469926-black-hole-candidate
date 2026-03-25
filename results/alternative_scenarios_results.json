@@ -1,0 +1,78 @@
+{
+  "target": "Gaia DR3 2469926638416055296",
+  "M2_derived": 52.1,
+  "tests": [
+    {
+      "scenario": "Main-sequence companion",
+      "test": "SED composite / bolometric dominance test",
+      "M2": 52.1,
+      "expected_L_Lsun": 300000,
+      "expected_Teff": 42000,
+      "flux_ratio_G_pct": 60000,
+      "verdict": "EXCLUDED",
+      "reason": "A 52.1 Msun MS star would be an O-type star with L ~ 300,000 Lsun and Teff ~ 42,000 K, outshining the 5.0 Lsun G-subgiant primary by a factor of ~60,000.  The SED would be completely dominated by a hot blue source.  The observed G-subgiant SED categorically excludes this scenario."
+    },
+    {
+      "scenario": "White dwarf",
+      "test": "Mass ceiling (Chandrasekhar limit)",
+      "M2": 52.1,
+      "M_chandrasekhar": 1.44,
+      "excess_factor": 36.2,
+      "verdict": "EXCLUDED",
+      "reason": "M2 = 52.1 Msun exceeds the Chandrasekhar limit (1.44 Msun) by a factor of 36.  No known single WD can reach this mass."
+    },
+    {
+      "scenario": "Neutron star",
+      "test": "Mass ceiling (TOV limit)",
+      "M2": 52.1,
+      "M_tov": 2.3,
+      "excess_factor": 22.7,
+      "verdict": "EXCLUDED",
+      "reason": "M2 = 52.1 Msun exceeds the TOV limit (2.3 Msun) by a factor of 23.  Even the most generous NS EOS cannot accommodate this mass.  This is robust to M1 uncertainty: even at M1 = 0.5 Msun, M2 remains above 40 Msun."
+    },
+    {
+      "scenario": "Hierarchical triple",
+      "test": "Mardling-Aarseth stability + photometric",
+      "P_inner_max_d": 10.7,
+      "M2_split": 26.1,
+      "verdict": "EXCLUDED",
+      "reason": "Stability requires P_inner < 10.7 d.  Two ~26 Msun MS stars would each be early B-type stars with combined L ~ 100,000 Lsun, completely dominating the 5 Lsun primary.  If both are compact objects, two ~26 Msun BHs in a tight binary is astrophysically contrived and would likely merge rapidly via gravitational radiation."
+    },
+    {
+      "scenario": "Stripped helium star",
+      "test": "UV/optical dominance + spectral signature",
+      "M2": 52.1,
+      "expected_Teff": "> 50000 K",
+      "expected_L_Lsun": 500000,
+      "verdict": "EXCLUDED",
+      "reason": "A 52.1 Msun stripped He star or Wolf-Rayet star would have L > 500,000 Lsun and Teff > 50,000 K, completely dominating the SED.  The source would appear as a bright blue object, inconsistent with the observed G-subgiant spectrum.  GALEX detected the source but with no calibrated UV flux, consistent with no hot companion."
+    },
+    {
+      "scenario": "Astrometric artefact",
+      "test": "NSS solution quality metrics",
+      "significance": 18.15,
+      "RUWE": 3.28,
+      "EN_sig": 123.0,
+      "GoF": -1.42,
+      "verdict": "DISFAVOURED",
+      "reason": "The Orbital solution has significance 18.1sigma (3.6x the threshold of 5).  RUWE = 3.3 is elevated, consistent with a binary.  EN_sig = 123 indicates coherent astrometric excess.  GoF = -1.42 is acceptable (near zero).  However, the parallax has 25% relative error and the source is faint (G = 15.4), where crowding can affect astrometry.  El-Badry+2024 notes that ~20% of Orbital solutions fail RV checks.  Independent RV confirmation is essential."
+    },
+    {
+      "scenario": "Chance alignment",
+      "test": "Orbital coherence test",
+      "significance": 18.15,
+      "period_days": 582.13,
+      "verdict": "DISFAVOURED",
+      "reason": "The orbital solution represents a coherent Keplerian signal at 18sigma over 582 d.  The high eccentricity (e = 0.743) is physical.  At G = 15.4, source confusion is more likely than for brighter sources, but Gaia spatial resolution (~0.1 arcsec) minimises blending.  A quantitative crowding analysis using Gaia epoch data would strengthen this assessment."
+    }
+  ],
+  "counts": {
+    "EXCLUDED": 5,
+    "DISFAVOURED": 2
+  },
+  "surviving_scenarios": [
+    "Astrometric artefact",
+    "Chance alignment"
+  ],
+  "conclusion": "STRONG BH CANDIDATE: Five of seven alternative scenarios are firmly excluded on luminosity or mass grounds.  The extreme M2 = 52.1 Msun places this firmly in the intermediate-mass BH (IMBH) regime if the orbital solution is genuine.  The two remaining scenarios (astrometric artefact, chance alignment) require independent RV confirmation to rule out."
+}

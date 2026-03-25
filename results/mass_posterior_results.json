@@ -1,0 +1,30 @@
+{
+  "solution_type": "Orbital",
+  "mass_type": "true (inclination resolved from astrometry)",
+  "M2_catalog": 52.1,
+  "M1_best": 1.0,
+  "M1_sigma": 0.2,
+  "parallax_mas": 0.4767,
+  "parallax_err_mas": 0.1212,
+  "period_d": 582.127,
+  "eccentricity": 0.7429,
+  "MC_draws": 500000,
+  "MC_valid": 500000,
+  "M2_median": 52.1,
+  "M2_68ci": [
+    46.9,
+    57.3
+  ],
+  "M2_90ci": [
+    43.5,
+    60.8
+  ],
+  "P_above_5Msun_percent": 100.0,
+  "P_above_NS_percent": 100.0,
+  "P_above_3Msun_percent": 100.0,
+  "P_above_10Msun_percent": 100.0,
+  "P_above_30Msun_percent": 100.0,
+  "P_above_100Msun_percent": 0.0,
+  "P_mass_gap_percent": 0.0,
+  "semi_major_axis_AU": 5.13
+}

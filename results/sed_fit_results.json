@@ -1,0 +1,38 @@
+{
+  "teff_gspphot": 5293.0,
+  "teff_colour": 5293,
+  "logg_gspphot": 3.89,
+  "bp_rp_obs": 1.188,
+  "bp_rp_intrinsic": 0.95,
+  "E_BP_RP": 0.238,
+  "A_G": 0.4498,
+  "A_V": 0.5701,
+  "M_G_raw": 3.84,
+  "M_G_corrected": 3.39,
+  "L_Lsun": 3.8,
+  "R_Rsun": 2.32,
+  "spectral_type_est": "G8-K0 IV",
+  "chi2_red_uncorrected": 15.41,
+  "chi2_red_dereddened": 4.99,
+  "bands": [
+    "G",
+    "BP",
+    "RP",
+    "J",
+    "H",
+    "Ks",
+    "W1",
+    "W2"
+  ],
+  "residuals_sigma": [
+    -0.25,
+    1.68,
+    0.9,
+    0.83,
+    2.58,
+    1.15,
+    -1.42,
+    -3.95
+  ],
+  "note": "GSP-Phot Teff/logg available; low extinction at b=-72.9 deg"
+}

@@ -1,0 +1,84 @@
+{
+  "baseline": {
+    "median": 52.08247135021229,
+    "p16": 46.85470469162494,
+    "p84": 57.32665397864936,
+    "P_BH_5": 1.0,
+    "P_BH_30": 0.99999
+  },
+  "M1_sweep": {
+    "0.5": {
+      "median": 51.13663200261535,
+      "P_BH_5": 1.0,
+      "P_BH_30": 0.999986
+    },
+    "0.7": {
+      "median": 51.52197273328608,
+      "P_BH_5": 1.0,
+      "P_BH_30": 0.99999
+    },
+    "0.9": {
+      "median": 51.916331630501475,
+      "P_BH_5": 1.0,
+      "P_BH_30": 0.999986
+    },
+    "1.0": {
+      "median": 52.10482612122201,
+      "P_BH_5": 1.0,
+      "P_BH_30": 0.999992
+    },
+    "1.2": {
+      "median": 52.467498055970935,
+      "P_BH_5": 1.0,
+      "P_BH_30": 0.999994
+    },
+    "1.5": {
+      "median": 53.03817799112201,
+      "P_BH_5": 1.0,
+      "P_BH_30": 0.999992
+    },
+    "2.0": {
+      "median": 53.95722175395113,
+      "P_BH_5": 1.0,
+      "P_BH_30": 0.999994
+    }
+  },
+  "parallax_sweep": {
+    "plx=0.7191": {
+      "distance_pc": 1390.6271728549575,
+      "M1_est": 1.0,
+      "note": "M1 from GSP-Phot, not distance-dependent for subgiants"
+    },
+    "plx=0.5979": {
+      "distance_pc": 1672.5204883759827,
+      "M1_est": 1.0,
+      "note": "M1 from GSP-Phot, not distance-dependent for subgiants"
+    },
+    "plx=0.4767": {
+      "distance_pc": 2097.755401720159,
+      "M1_est": 1.0,
+      "note": "M1 from GSP-Phot, not distance-dependent for subgiants"
+    },
+    "plx=0.3555": {
+      "distance_pc": 2812.939521800281,
+      "M1_est": 1.0,
+      "note": "M1 from GSP-Phot, not distance-dependent for subgiants"
+    },
+    "plx=0.2343": {
+      "distance_pc": 4268.032437046521,
+      "M1_est": 1.0,
+      "note": "M1 from GSP-Phot, not distance-dependent for subgiants"
+    }
+  },
+  "BH_threshold_sweep": {
+    "3.0": 1.0,
+    "5.0": 1.0,
+    "10.0": 1.0,
+    "20.0": 1.0,
+    "30.0": 0.99999,
+    "40.0": 0.989584,
+    "50.0": 0.653684,
+    "60.0": 0.067326,
+    "80.0": 0.0
+  }
+}

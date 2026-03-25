@@ -1,0 +1,24 @@
+{
+  "M1": 1.0,
+  "M2_true": 52.1,
+  "L_primary": 5.0,
+  "Teff_primary": 5293,
+  "L_companion_hyp": 826227.0,
+  "Teff_companion_hyp": 55002.0,
+  "R_companion_hyp": 10.01,
+  "bolometric_ratio": 165245.5,
+  "band_flux_ratios": {
+    "G": 24653239.18,
+    "BP": 50201155.02,
+    "RP": 13228967.27,
+    "J": 5625686.22,
+    "H": 4004982.18,
+    "Ks": 3234941.96,
+    "W1": 2544349.64,
+    "W2": 2274573.81
+  },
+  "max_hidden_mass_Msun": 0.75,
+  "detection_threshold": 0.05,
+  "verdict": "LUMINOUS COMPANION FIRMLY EXCLUDED",
+  "note": "M2 = 52.1 Msun MS companion would be an O-type star completely dominating the SED.  The observed single G-subgiant profile categorically excludes this."
+}

@@ -1,0 +1,46 @@
+{
+  "target": "Gaia DR3 2469926638416055296",
+  "checks": [
+    {
+      "check": "Photometric variability",
+      "gaia_var_flag": "NOT_AVAILABLE",
+      "comment": "No variability classification in Gaia DR3 vari tables. At P = 582 d and very high eccentricity (e = 0.743), tidal modulation near periastron may be present but likely below detection threshold at G = 15.4.",
+      "status": "PASS"
+    },
+    {
+      "check": "Neighbour contamination",
+      "search_radius_arcsec": 5.0,
+      "n_neighbours_found": 0,
+      "comment": "At G = 15.4, the source is relatively faint.  At high Galactic latitude (b = -72.9 deg), source density is very low, minimising confusion.  RUWE = 3.3 is elevated but consistent with binary photo-centre motion.",
+      "status": "PASS"
+    },
+    {
+      "check": "Literature veto",
+      "simbad_type": "No SIMBAD match",
+      "known_binary": false,
+      "bibliography_count": 0,
+      "comment": "No SIMBAD match within 5 arcsec.  The source has no known cross-identification in HD, HIP, TYC, or other major catalogues.  This is a novel discovery candidate with no prior literature association to any compact companion.  At G = 15.4 this is too faint for most historical bright-star catalogues.",
+      "status": "PASS"
+    },
+    {
+      "check": "High-energy cross-match",
+      "ROSAT_2RXS": "No match within 30 arcsec",
+      "XMM_4XMM": "No match within 15 arcsec",
+      "eRASS": "Not yet public at this position",
+      "comment": "No ROSAT or XMM detection.  At b = -72.9 deg, Galactic absorption is minimal.  The absence of X-ray emission is consistent with a quiescent (non-accreting) BH in a detached system with e = 0.743 and P = 582 d.  At periastron, a(1-e) ~ 1.6 AU, which is still much larger than the Roche lobe of the subgiant primary.",
+      "status": "PASS"
+    },
+    {
+      "check": "Kinematics / population",
+      "population": "Halo",
+      "z_height_kpc": -2.01,
+      "galactic_l": 138.176,
+      "galactic_b": -72.916,
+      "RV_km_s": "Not measured",
+      "comment": "At l = 138.2 deg, b = -72.9 deg, d = 2098 pc, z = -2.01 kpc below the plane.  With |z| ~ 2.0 kpc, this source is firmly in the Galactic halo.  Halo membership is consistent with an old, metal-poor population where primordial or early-Universe BH formation channels may operate.  No RV is available from Gaia DR3 to compute full space velocities.",
+      "status": "PASS"
+    }
+  ],
+  "all_pass": true,
+  "summary": "All archival veto checks passed.  Halo membership at |z| ~ 2.0 kpc is noteworthy.  No SIMBAD match confirms this would be a novel discovery."
+}
